@@ -1,0 +1,16 @@
+[project]
+name = "model-profile-api"
+version = "0.1.0"
+description = "Back-end API for the Model Listing Site"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

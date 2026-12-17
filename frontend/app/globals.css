@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Minimum 44x44 CSS px touch target (Requirement 5.2). */
+  .touch-target {
+    @apply inline-flex min-h-[44px] min-w-[44px] items-center justify-center;
+  }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
